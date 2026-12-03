@@ -12,7 +12,7 @@ export default function ProjectSection({ projects }: ProjectSectionProps) {
 
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {Object.entries(projects).map(([id, project], i) => (
-                    <ProjectCard key={id} project={project} />
+                    <ProjectCard key={id} href={id} project={project} />
                 ))}
             </div>
         </section>
