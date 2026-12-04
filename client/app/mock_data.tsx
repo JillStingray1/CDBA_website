@@ -144,7 +144,15 @@ Development of four specific use cases, representing diverse freight tasks and o
 Engagement with government and industry stakeholders to identify deployment barriers, opportunities and enabling conditions. 
 
 Development of a staged implementation framework and playbook incorporating trial preparation, operational readiness, performance indicators, safety assurance, governance and pathways to commercial deployment. `
-    },],
+    },
+    {
+      heading: "Research impact",
+
+      body: `The research provides an evidence-based foundation for positioning WA as a leader in automated freight innovation. Its findings can inform government policy, regulatory reform, infrastructure investment and industry decision-making, reducing uncertainty associated with the adoption of emerging technologies. 
+
+The implementation framework supports a coordinated transition towards safer, more efficient, resilient and potentially more sustainable freight supply chains. It also establishes a foundation for future industry–government–university collaborations, technology demonstrations and an automated freight living lab in WA. `
+    }],
+
     team: [
       { name: "Doina Olaru", role: "Team Member" },
       { name: "Brett Smith", role: "Team Member" },
