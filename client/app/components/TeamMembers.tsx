@@ -1,6 +1,5 @@
 import Image from "next/image";
-import styles from "./TeamMembers.module.css";
- import { TeamMember } from "../types";
+import { TeamMember } from "../types";
 
 function PersonIcon() {
   return (
@@ -9,7 +8,7 @@ function PersonIcon() {
     </svg>
   );
 }
- 
+
 export default function TeamMembers({
   members,
   heading = "Team members",
@@ -19,18 +18,25 @@ export default function TeamMembers({
 }) {
   return (
     <section>
-      <h2 className={styles.heading}>{heading}</h2>
-      <ul className={styles.team}>
+      <h2 className="mb-6 text-[1.1rem] font-bold">{heading}</h2>
+      {/* Spread out in a row when the sidebar stacks on small screens */}
+      <ul className="grid list-none grid-cols-2 gap-x-2 gap-y-7 max-[720px]:mx-auto max-[720px]:max-w-[480px] max-[720px]:grid-cols-4">
         {members.map((member, i) => (
-          <li key={i} className={styles.member}>
-            <div className={styles.avatar}>
+          <li key={i} className="flex flex-col items-center gap-[0.6rem]">
+            <div className="relative flex size-11 items-center justify-center overflow-hidden rounded-full bg-[#bdbdbd] text-white">
               {member.avatar ? (
-                <Image src={member.avatar} alt={member.name} fill sizes="44px" />
+                <Image
+                  src={member.avatar}
+                  alt={member.name}
+                  fill
+                  sizes="44px"
+                  className="object-cover"
+                />
               ) : (
                 <PersonIcon />
               )}
             </div>
-            <span className={styles.text}>
+            <span className="text-xs leading-[1.3]">
               <strong>{member.name}</strong>
               <br />
               {member.role}
@@ -41,4 +47,3 @@ export default function TeamMembers({
     </section>
   );
 }
- 
