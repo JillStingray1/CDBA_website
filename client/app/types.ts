@@ -12,6 +12,9 @@ export type TeamMember = {
   name: string;
   role: string;
   avatar?: string; // optional image URL; falls back to a placeholder icon
+  description?: string;
+  email?: string;
+  research_link?: string;
 };
 
 
