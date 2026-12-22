@@ -6,14 +6,13 @@ import ImageIcon from "@/app/components/ImageIcon";
 import { projects } from "@/app/mock_data";
 import DetailSection from "@/app/components/DetailSection";
 
-// Tells Next which project pages exist at build time, so they can be prerendered.
+
 export function generateStaticParams() {
   return Object.keys(projects).map((project_name) => ({ project_name }));
 }
 
 type PageProps = { params: Promise<{ project_name: string }> };
 
-// Reads the URL param, so it has to live inside a Suspense boundary.
 async function ProjectContent({ params }: PageProps) {
   const { project_name } = await params;
   const project = projects[project_name];
@@ -67,7 +66,6 @@ async function ProjectContent({ params }: PageProps) {
 export default function ProjectPage({ params }: PageProps) {
   return (
     <Suspense
-      // Empty page shell shown while the project loads (same layout, no content)
       fallback={
         <div className="grid min-h-screen grid-cols-[220px_1fr] bg-background max-[720px]:grid-cols-1">
           <aside className="bg-primary" />
